@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维模型点位标注与修改"
+  short_description: "在三维模型上识别圆孔和拐角，按编号测距并预览尺寸修改"
+  default_prompt: "用 $model-point-annotation 标注当前模型的拐角、连接位置和圆孔。"
